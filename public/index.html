@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#10152b">
+<title>JFFUNSTORE.id — Top Up Robux</title>
+<style>
+:root{--bg:#0b1020;--panel:#131b31;--panel2:#192440;--line:#293653;--text:#f5f7ff;--muted:#9eabc5;--blue:#6d8cff;--cyan:#48d7e8;--green:#32d296}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 50% -20%,#253b70 0,transparent 45%),var(--bg);color:var(--text);font:15px/1.5 Inter,system-ui,Arial,sans-serif}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 32px));margin:auto}
+header{position:sticky;top:0;z-index:10;background:#0b1020eF;backdrop-filter:blur(14px);border-bottom:1px solid #26324d}
+.nav{height:70px;display:flex;align-items:center;justify-content:space-between;gap:18px}.brand{font-weight:900;font-size:21px;letter-spacing:-.7px}.brand b{color:var(--cyan)}nav{display:flex;gap:22px;color:#c2cce0;font-size:14px}nav a:hover{color:var(--cyan)}.pill{background:#1b2947;border:1px solid #34486e;border-radius:99px;padding:8px 13px;font-size:12px;color:#bcd2ff}
+.hero{padding:58px 0 32px;text-align:center}.eyebrow{display:inline-block;color:#9cecf2;background:#153342;border:1px solid #256174;padding:6px 12px;border-radius:99px;font-size:12px;font-weight:700}.hero h1{font-size:clamp(34px,6vw,58px);line-height:1.04;letter-spacing:-2px;margin:18px 0 12px}.hero h1 span{background:linear-gradient(90deg,#69a0ff,#54e4df);background-clip:text;color:transparent}.hero p{color:var(--muted);max-width:600px;margin:0 auto 24px}.stats{display:flex;justify-content:center;gap:10px;flex-wrap:wrap}.stats span{border:1px solid var(--line);background:#111a30;padding:8px 13px;border-radius:12px;color:#c5d0e7;font-size:12px}
+.layout{display:grid;grid-template-columns:1.25fr .75fr;gap:20px;align-items:start}.card{background:linear-gradient(160deg,#17213a,#11192c);border:1px solid var(--line);border-radius:20px;padding:22px;box-shadow:0 18px 50px #0002}.card h2{margin:0 0 5px;font-size:21px}.sub{color:var(--muted);font-size:13px;margin:0 0 20px}.label{display:block;font-weight:700;font-size:13px;margin:18px 0 8px}.input{width:100%;background:#0c1427;border:1px solid #33415f;color:white;border-radius:12px;padding:13px 14px;font:inherit;outline:none}.input:focus{border-color:var(--blue);box-shadow:0 0 0 3px #6d8cff22}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.pack{cursor:pointer;text-align:left;background:#101a30;border:1px solid #2c3a59;border-radius:14px;padding:13px;color:white;transition:.15s}.pack:hover,.pack.active{border-color:var(--cyan);background:#153044;transform:translateY(-1px)}.pack strong{display:block;font-size:17px}.pack small{color:#9eabc5}.popular{font-size:10px;color:#80eee2;float:right}
+.customrow{display:flex;align-items:center;gap:10px}.customrow .input{max-width:180px}.hint{font-size:12px;color:var(--muted);margin-top:7px}
+.summary{position:sticky;top:90px}.sumline{display:flex;justify-content:space-between;gap:12px;padding:11px 0;border-bottom:1px solid #293653;color:#c2cce0}.sumline b{color:white}.total{font-size:25px;font-weight:900;color:var(--cyan)}.btn{width:100%;border:0;border-radius:13px;padding:14px 18px;background:linear-gradient(100deg,#557cff,#28c8d9);color:#061326;font-weight:900;font-size:15px;cursor:pointer;margin-top:17px}.btn:hover{filter:brightness(1.08)}.safe{color:#8fa0bf;font-size:11px;text-align:center;margin-top:12px}
+.section{padding:36px 0}.sectionhead{display:flex;justify-content:space-between;align-items:end;margin-bottom:16px}.sectionhead h2{margin:0;font-size:25px}.sectionhead p{margin:4px 0 0;color:var(--muted);font-size:13px}.three{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.mini{background:#121c32;border:1px solid var(--line);border-radius:16px;padding:18px}.mini strong{display:block;font-size:17px}.mini p{margin:5px 0 0;color:var(--muted);font-size:12px}.row{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid #293653}.row:last-child{border:0}.muted{color:var(--muted)}.empty{text-align:center;color:var(--muted);padding:25px 8px;font-size:13px}
+footer{border-top:1px solid var(--line);padding:25px 0 40px;color:var(--muted);font-size:12px}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.chatbtn{position:fixed;right:22px;bottom:22px;z-index:20;border:0;border-radius:99px;background:linear-gradient(120deg,#4e83ff,#30d5cf);color:#071326;font-weight:900;padding:14px 19px;box-shadow:0 10px 35px #0008;cursor:pointer}.chatbox{display:none;position:fixed;right:22px;bottom:82px;width:min(340px,calc(100vw - 44px));height:420px;z-index:20;background:#111a30;border:1px solid #3a4a6d;border-radius:18px;overflow:hidden;box-shadow:0 20px 60px #0009}.chathead{padding:14px;background:#1a2a49;font-weight:800}.chatbody{height:300px;padding:13px;overflow:auto;color:#c9d5eb;font-size:13px}.bubble{background:#20304e;padding:9px 11px;border-radius:12px;margin:8px 0;max-width:90%}.chatinput{display:flex;padding:10px;gap:7px}.chatinput input{min-width:0;flex:1;background:#0b1428;border:1px solid #33415f;color:white;border-radius:10px;padding:10px}.chatinput button{border:0;border-radius:10px;padding:0 13px;background:var(--cyan);font-weight:800}
+.modal{display:none;position:fixed;inset:0;z-index:30;background:#030712c9;align-items:center;justify-content:center;padding:16px}.modalbox{width:min(470px,100%);background:#131d34;border:1px solid #3b4d70;border-radius:20px;padding:24px}.modalbox h2{margin:0 0 8px}.ordercode{font-size:24px;font-weight:900;letter-spacing:1px;color:var(--cyan);background:#0a1427;border:1px dashed #4c7192;padding:14px;text-align:center;border-radius:12px;margin:14px 0}.notice{font-size:12px;color:#f5d69a;background:#392f1c;border:1px solid #67502c;padding:12px;border-radius:12px}.close{float:right;background:none;border:0;color:white;font-size:22px;cursor:pointer}
+@media(max-width:760px){nav{gap:12px;font-size:12px}.nav{height:62px}.layout{grid-template-columns:1fr}.summary{position:static}.three{grid-template-columns:1fr}.hero{padding-top:42px}.card{padding:18px}}
+@media(max-width:430px){nav a:nth-child(2){display:none}.grid{grid-template-columns:repeat(2,1fr)}.brand{font-size:18px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav"><a class="brand" href="#"><b>JF</b>FUNSTORE<span style="color:var(--cyan)">.id</span></a><button class="pill" id="adminOpen" style="cursor:pointer;background:#24385f;color:#fff">⚙ Admin</button><nav><a href="#beli">Beli Robux</a><a href="#leaderboard">Leaderboard</a><a href="#riwayat">Riwayat</a><a href="#cek">Cek Pesanan</a></nav><span class="pill">● Layanan Online</span></div></header>
+<main class="wrap">
+<section class="hero"><span class="eyebrow">⚡ TOP UP ROBUX • JFFUNSTORE.ID</span><h1>Top Up <span>Robux</span><br>Jadi Lebih Mudah</h1><p>Pilih nominal Robux, masukkan username tujuan, lalu lanjutkan pesanan. Harga ditampilkan transparan sebelum checkout.</p><div class="stats"><span>🔒 Tanpa password Roblox</span><span>💳 QRIS (integrasi diperlukan)</span><span>🎧 Bantuan admin</span></div></section>
+<section class="layout" id="beli">
+<div class="card"><h2>🛒 Beli Robux</h2><p class="sub">Pilih paket yang kamu inginkan atau masukkan nominal sendiri.</p>
+<label class="label" for="username">Username Roblox</label><div class="customrow"><input id="username" class="input" placeholder="Masukkan username Roblox" autocomplete="off"><button class="btn" id="verifyUser" style="width:auto;white-space:nowrap;margin:0">Cek Username</button></div><div class="hint" id="userCheckMsg">Cek nama pengguna Roblox sebelum membuat pesanan.</div>
+<label class="label">Pilih nominal Robux</label><div class="grid" id="packages"></div>
+<label class="label" for="custom">Nominal custom (10–1.000 Robux)</label><div class="customrow"><input id="custom" class="input" type="number" min="10" max="1000" step="1" placeholder="Contoh: 150"><span class="muted">Robux</span></div><div class="hint">Harga custom mengikuti rentang harga toko. Periksa total sebelum membuat pesanan.</div>
+<label class="label" for="contact">Kontak (opsional)</label><input id="contact" class="input" placeholder="Email atau WhatsApp untuk konfirmasi">
+</div>
+<aside class="card summary"><h2>Ringkasan Pesanan</h2><p class="sub">Pastikan username dan nominal sudah benar.</p><div class="sumline"><span>Username</span><b id="sumUser">—</b></div><div class="sumline"><span>Nominal</span><b id="sumRobux">0 R</b></div><div class="sumline"><span>Harga</span><b id="sumPrice">Rp0</b></div><div class="sumline"><span>Biaya layanan</span><b>Rp0</b></div><div style="padding-top:17px"><div class="muted" style="font-size:12px">Total pembayaran</div><div class="total" id="total">Rp0</div></div><button class="btn" id="buy">Beli Sekarang →</button><div class="safe">Jangan pernah berikan password, OTP, atau cookie Roblox.</div></aside>
+</section>
+<section class="section" id="leaderboard"><div class="sectionhead"><div><h2>🏆 Leaderboard</h2><p>Top up di JFFUNSTORE.id</p></div><span class="pill">Per bulan</span></div><div class="three"><div class="mini"><strong>🥇 —</strong><p>Belum ada peringkat</p></div><div class="mini"><strong>🥈 —</strong><p>Menunggu transaksi</p></div><div class="mini"><strong>🥉 —</strong><p>Menunggu transaksi</p></div></div></section>
+<section class="section" id="riwayat"><div class="sectionhead"><div><h2>🧾 Riwayat Pembelian</h2><p>Username pelanggan disamarkan untuk menjaga privasi.</p></div></div><div class="card" id="history"><div class="empty">Belum ada transaksi berhasil yang ditampilkan.</div></div></section>
+<section class="section" id="cek"><div class="card"><h2>🔎 Cek Pesanan</h2><p class="sub">Masukkan kode pesanan untuk melihat statusnya di perangkat demo ini.</p><div class="customrow"><input class="input" id="checkcode" placeholder="Contoh: JF-AB12CD"><button class="btn" style="width:auto;margin:0" id="check">Cek</button></div><p id="checkresult" class="hint"></p></div></section>
+</main>
+<footer><div class="wrap foot"><span><b style="color:white">JFFUNSTORE.id</b> · Toko independen, bukan bagian dari Roblox Corporation.</span><span>© 2026 JFFUNSTORE.id · Demo tampilan website</span></div></footer>
+<button class="chatbtn" id="chatToggle">💬 Live Chat</button><div class="chatbox" id="chatbox"><div class="chathead">Live Chat JFFUNSTORE <button class="close" id="chatClose">×</button><div style="font-size:11px;font-weight:400;color:#aabbd7">Admin support</div></div><div class="chatbody" id="chatbody"><div class="bubble">Halo! Ada yang bisa kami bantu? (Mode demo — pesan belum terkirim ke admin.)</div></div><div class="chatinput"><input id="chatmsg" placeholder="Tulis pesan..."><button id="sendchat">Kirim</button></div></div>
+<div class="modal" id="adminLogin"><div class="modalbox"><button class="close" id="adminLoginClose">×</button><h2>🔐 Admin JFFUNSTORE</h2><p class="sub">Masukkan password admin untuk membuka panel.</p><input id="adminPassword" class="input" type="password" placeholder="Password admin"><p id="adminLoginMsg" class="hint"></p><button class="btn" id="adminLoginBtn">Masuk Admin</button><div class="notice" style="margin-top:14px">Mode demo: password yang ditanam di file HTML dapat dilihat dari kode sumber. Jangan gunakan password ini untuk panel admin publik.</div></div></div>
+<div class="modal" id="adminPanel"><div class="modalbox" style="width:min(720px,100%);max-height:85vh;overflow:auto"><button class="close" id="adminPanelClose">×</button><h2>⚙ Panel Admin JFFUNSTORE</h2><p class="sub">Daftar pesanan yang tersimpan pada browser/perangkat ini.</p><div id="adminOrders"><div class="empty">Belum ada pesanan.</div></div><button class="btn" id="adminLogout" style="background:#34435f;color:white">Keluar Admin</button></div></div>
+<div class="modal" id="modal"><div class="modalbox"><button class="close" id="modalClose">×</button><h2>Pesanan dibuat (demo)</h2><p class="sub">Simpan kode pesanan ini untuk pengecekan.</p><div class="ordercode" id="newcode"></div><div class="sumline"><span>Username</span><b id="modalUser"></b></div><div class="sumline"><span>Robux</span><b id="modalRobux"></b></div><div class="sumline"><span>Total</span><b id="modalPrice"></b></div><div class="notice" style="margin-top:15px">Pembayaran QRIS dinamis belum aktif. QR pada gambar yang kamu kirim adalah QRIS statis; nominal tidak bisa otomatis diubah dari website. Untuk pembayaran sesuai total pesanan, website perlu dihubungkan ke penyedia QRIS dinamis resmi dan backend verifikasi pembayaran.</div><button class="btn" id="done">Mengerti</button></div></div>
+<script>
+const prices=[[10,1500],[50,7500],[100,13000],[200,26000],[300,39000],[400,52000],[500,65000],[600,78000],[700,91000],[800,104000],[900,117000],[1000,130000]];
+const packs=[10,50,100,200,300,400,500,600,700,800,900,1000];let selected=0;const $=id=>document.getElementById(id);
+const rupiah=n=>'Rp'+Math.round(n).toLocaleString('id-ID');
+function priceFor(n){if(n<=10)return 1500;if(n<=50)return n*150;if(n<=100)return 7500+(n-50)*110;return n*130}
+function setAmount(n){selected=n;$('custom').value=n||'';document.querySelectorAll('.pack').forEach(b=>b.classList.toggle('active',+b.dataset.n===n));update()}
+function update(){const n=selected, p=n?priceFor(n):0;$('sumUser').textContent=$('username').value.trim()||'—';$('sumRobux').textContent=n.toLocaleString('id-ID')+' R';$('sumPrice').textContent=rupiah(p);$('total').textContent=rupiah(p)}
+$('packages').innerHTML=packs.map(n=>`<button class="pack" data-n="${n}"><strong>${n.toLocaleString('id-ID')} R</strong><small>${rupiah(priceFor(n))}</small>${n===100?'<span class="popular">POPULER</span>':''}</button>`).join('');
+document.querySelectorAll('.pack').forEach(b=>b.addEventListener('click',()=>setAmount(+b.dataset.n)));
+$('custom').addEventListener('input',e=>{let n=Number(e.target.value);selected=Number.isInteger(n)&&n>=10&&n<=1000?n:0;document.querySelectorAll('.pack').forEach(b=>b.classList.toggle('active',+b.dataset.n===selected));update()});
+$('username').addEventListener('input',update);
+let orders=JSON.parse(localStorage.getItem('jff_orders')||'{}');
+$('buy').onclick=()=>{let u=$('username').value.trim();if(!u)return alert('Masukkan username Roblox terlebih dahulu.');if(!selected)return alert('Pilih nominal 10 sampai 1.000 Robux.');let code='JF-'+Math.random().toString(36).slice(2,8).toUpperCase();let o={code,user:u,robux:selected,total:priceFor(selected),status:'Menunggu pembayaran'};orders[code]=o;localStorage.setItem('jff_orders',JSON.stringify(orders));$('newcode').textContent=code;$('modalUser').textContent=u;$('modalRobux').textContent=selected+' R';$('modalPrice').textContent=rupiah(o.total);$('modal').style.display='flex'};
+$('check').onclick=()=>{let code=$('checkcode').value.trim().toUpperCase(),o=orders[code];$('checkresult').textContent=o?`Pesanan ${o.code} · ${o.robux} R · ${rupiah(o.total)} · Status: ${o.status}`:'Kode tidak ditemukan di data demo perangkat ini.'};
+$('modalClose').onclick=$('done').onclick=()=>$('modal').style.display='none';
+$('chatToggle').onclick=()=>$('chatbox').style.display='block';$('chatClose').onclick=()=>$('chatbox').style.display='none';
+$('sendchat').onclick=()=>{let v=$('chatmsg').value.trim();if(!v)return;let b=document.createElement('div');b.className='bubble';b.textContent=v;$('chatbody').appendChild(b);let note=document.createElement('div');note.className='hint';note.textContent='Pesan tersimpan hanya di tampilan demo; integrasi server/admin diperlukan.';$('chatbody').appendChild(note);$('chatmsg').value='';$('chatbody').scrollTop=$('chatbody').scrollHeight};
+update();
+
+// Demo admin panel. Password sisi browser bukan keamanan produksi.
+const ADMIN_DEMO_PASSWORD = 'jffunstore2468';
+$('adminOpen').onclick=()=>{$('adminLogin').style.display='flex';$('adminPassword').value='';$('adminLoginMsg').textContent=''};
+$('adminLoginClose').onclick=()=>$('adminLogin').style.display='none';
+$('adminPanelClose').onclick=()=>$('adminPanel').style.display='none';
+$('adminLoginBtn').onclick=()=>{
+  if($('adminPassword').value===ADMIN_DEMO_PASSWORD){
+    $('adminLogin').style.display='none';renderAdminOrders();$('adminPanel').style.display='flex';
+  } else $('adminLoginMsg').textContent='Password salah.';
+};
+$('adminPassword').addEventListener('keydown',e=>{if(e.key==='Enter')$('adminLoginBtn').click()});
+$('adminLogout').onclick=()=>$('adminPanel').style.display='none';
+function renderAdminOrders(){
+  const list=Object.values(orders).sort((a,b)=>b.code.localeCompare(a.code));
+  if(!list.length){$('adminOrders').innerHTML='<div class="empty">Belum ada pesanan pada browser ini.</div>';return}
+  $('adminOrders').innerHTML=list.map(o=>`<div class="mini" style="margin:10px 0"><div class="row"><b>${o.code}</b><b>${rupiah(o.total)}</b></div><div class="row"><span>Username: ${escapeHtml(o.user)}</span><span>${o.robux} R</span></div><div class="row"><span>Status: <b>${o.status}</b></span><select class="input statusSelect" data-code="${o.code}" style="width:auto;padding:7px"><option ${o.status==='Menunggu pembayaran'?'selected':''}>Menunggu pembayaran</option><option ${o.status==='Pembayaran diterima'?'selected':''}>Pembayaran diterima</option><option ${o.status==='Diproses'?'selected':''}>Diproses</option><option ${o.status==='Selesai'?'selected':''}>Selesai</option><option ${o.status==='Dibatalkan'?'selected':''}>Dibatalkan</option></select></div></div>`).join('');
+  document.querySelectorAll('.statusSelect').forEach(sel=>sel.onchange=()=>{orders[sel.dataset.code].status=sel.value;localStorage.setItem('jff_orders',JSON.stringify(orders));renderAdminOrders()});
+}
+function escapeHtml(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+// Cek username melalui endpoint publik Roblox; jika browser memblokir request, beri tahu pengguna.
+$('verifyUser').onclick=async()=>{
+  const username=$('username').value.trim();
+  if(!username){$('userCheckMsg').textContent='Masukkan username Roblox dulu.';return}
+  $('userCheckMsg').textContent='Sedang memeriksa username...';
+  try{
+    const res=await fetch('/api/roblox/username',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({username})});
+    if(!res.ok)throw new Error('Server pemeriksaan belum aktif atau gagal menghubungi Roblox');
+    const data=await res.json();
+    const found=data.user;
+    if(found){$('userCheckMsg').textContent=`✓ Username ditemukan: ${found.name} (ID: ${found.id})`;$('userCheckMsg').style.color='#6ee7b7'}
+    else{$('userCheckMsg').textContent='Username tidak ditemukan. Periksa ejaan username.';$('userCheckMsg').style.color='#ffb4a8'}
+  }catch(e){$('userCheckMsg').textContent='Server pemeriksaan belum aktif. Deploy website melalui Railway agar fitur cek username bekerja.';$('userCheckMsg').style.color='#ffd58a'}
+};
+
+</script>
+</body></html>
